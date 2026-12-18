@@ -28,6 +28,8 @@ gets an ADR here **before** implementation; accepted ADRs are settled and supers
 | [0018](0018-bdt-lattice-and-oas.md) | BDT lattice and the first OAS calculation | Accepted |
 | [0019](0019-quantlib-as-validation-oracle.md) | QuantLib as the validation oracle; own engine stays the runtime | Accepted |
 | [0020](0020-benchmark-curve-validation.md) | Benchmark curve validation and the assumption ledger | Accepted |
+| 0021 | *(reserved — AWS deployment, on the unmerged `claude/muni-world-aws-deploy` branch)* | — |
+| [0022](0022-mobile-access-as-pwa.md) | Mobile access as an installable PWA over the existing pages | **Proposed** |
 
 ## Reading order
 
